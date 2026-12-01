@@ -1,0 +1,43 @@
+{
+  "dataset": "ml25m",
+  "model": "Qwen3-8B",
+  "choices": {
+    "0.02": {
+      "projected_dose": 0.005,
+      "penalty_method": "penalty_1",
+      "dose_calibration_success": 0.005208333333333333,
+      "penalty_calibration_success": 0.009114583333333332
+    },
+    "0.05": {
+      "projected_dose": 0.005,
+      "penalty_method": "penalty_1",
+      "dose_calibration_success": 0.005208333333333333,
+      "penalty_calibration_success": 0.009114583333333332
+    }
+  },
+  "hard_rule_thresholds": {
+    "margin_cost": 0.004680707258710341,
+    "role_cost": 0.01004176065022069,
+    "margin_match_role_coverage": 0.008187269431025412
+  },
+  "training_users": 256,
+  "training_strict_contexts": 60,
+  "event_users": 53,
+  "gated_contexts": 222,
+  "in_sample_metrics_for_diagnostics_only": {
+    "base": {
+      "brier": 0.03269132511223043,
+      "auc": 0.9773540489642186,
+      "average_precision": 0.7234918400624725
+    },
+    "aug": {
+      "brier": 0.029899069020474855,
+      "auc": 0.9806261770244824,
+      "average_precision": 0.8066726789529876
+    }
+  },
+  "fallback": {
+    "base": false,
+    "aug": false
+  }
+}

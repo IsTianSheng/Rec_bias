@@ -1,0 +1,50 @@
+{
+  "ml1m": {
+    "Qwen3-8B": {
+      "contexts": 1152,
+      "undefined": 72,
+      "outcomes": 5400
+    },
+    "Llama-3.1-8B-Instruct": {
+      "contexts": 1152,
+      "undefined": 72,
+      "outcomes": 5400
+    }
+  },
+  "amazon_beauty": {
+    "Qwen3-8B": {
+      "contexts": 1152,
+      "undefined": 54,
+      "outcomes": 5490
+    },
+    "Llama-3.1-8B-Instruct": {
+      "contexts": 1152,
+      "undefined": 54,
+      "outcomes": 5490
+    }
+  },
+  "ml25m": {
+    "Qwen3-8B": {
+      "contexts": 1152,
+      "undefined": 0,
+      "outcomes": 5760
+    },
+    "Llama-3.1-8B-Instruct": {
+      "contexts": 1152,
+      "undefined": 0,
+      "outcomes": 5760
+    }
+  },
+  "steam": {
+    "Qwen3-8B": {
+      "contexts": 1152,
+      "undefined": 45,
+      "outcomes": 5535
+    },
+    "Llama-3.1-8B-Instruct": {
+      "contexts": 1152,
+      "undefined": 45,
+      "outcomes": 5535
+    }
+  }
+}

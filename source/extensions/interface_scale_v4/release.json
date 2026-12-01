@@ -1,0 +1,158 @@
+{
+  "version": "interface_scale_v4",
+  "status": "frozen_before_evaluation",
+  "sources": {
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/interface_scale_v4/PLAN.md": "a0d258e60849e9c05a5fadb75266e78c4de5a034a9d26e5f4ccaf0c798ac20c3",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/interface_scale_v4/data.py": "56c71c46fabf0076c67cf815695f50b7f5f619a976790f371337e05129f798b2",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/interface_scale_v4/verify.py": "9b86f6d7038fdd6bc44c5df5a9128ae8ed48533c179299ae26c27599c538744d",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/interface_scale_v4/run_context.py": "448a38c5f8a3f68e4122524a4b8b7d6bc6a32c5743c9dbefca9d154c054da3c2",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/interface_scale_v4/audit_results.py": "97a62a4a76e74351b421671eb76d7b80246dba49236741c0fedfadfed0180807",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/interface_scale_v4/freeze.py": "1199d9fe725cb77d5c8f031b6bcd332368f75e2a81a3a2f69fa29d009dc48bc4",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/interface_scale_v4/analyze.py": "7ec7e28b27021ce9a36bc23f57f28a73ba64eef9dc7088c7cf1518b822cb6e78",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/interface_scale_v4/pipeline.py": "b2b664ac66015f84d0ec8a762fbc967e1404c1dfcc719e58f0b233d0ec6208a0",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/interface_scale_v4/test_cpu.py": "991945f1762d675ac7bfa57e89cd3d2d6d2d91048e3c66c059a2c4439b9aae22",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/interface_scale_v4/supervisor.py": "84629b70ca2bb89b704c596ec4daeda8b28e9d43896899ec0b1a8f5d96d9b5ba",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/external_validation_v3/code/experiment.py": "f94678e405c8368f167a9482282181c4f48c939ae43c0c93534ff0faa79f8062",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/external_validation_v3/code/lib.py": "91d15530973d0b7456e0cad70c944fb082d27f6d65902be834a0521e29603dd9",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/code/common.py": "25a77532b3f884193fe23a263968775e3974364643e25f7fdf86b13f90a10f17",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/code/geometry.py": "45a6544a46a282ed1a1ea87c88a892904b133ac72fa63665db7044af98ee2fd4",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/code/live.py": "37942b9ab8736c8422e01f7670fbd549c08cd5ba1747acce352c67ab073555d4",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/code/suffix_execution.py": "a91a5feba6ee20b42f38b5c0019f12bc5956924594958f9ab9bc8f763f2f04d2",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/engineering/controller_math.py": "edf265c3283fa183dbec18fecd62ea1e7a86db7561ebc7bed6643289ddd61bab",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/engineering/run_endpoint_controller.py": "5270989ade5e126fc41492b5ea5c50b6bc5078b595c750926ff477af02d51b1b"
+  },
+  "inputs": {
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/results/prepare/ml1m/core55/Qwen3-4B/20261027T152352Z-760fe63c/rows.parquet": "67184be57e470a4bef76b1936da5d3a8a89c18bdd361d2d54f1261916aef500a",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/results/prepare/ml1m/core55/Qwen3-4B/20261027T152352Z-760fe63c/metadata.npz": "79ee3d239fd71c31edc44fc4f7b455ed0e4b180b66940ffc3074186aa99bcdf2",
+    "/gemini/code/research/rec_bias/LatentSteer/current/inputs/revision_v3/data/trainonly_v3/ml1m/prompts.jsonl": "26ae181e4cbffac4cf56cf8dc6ed37c64e9ad4d4fd94fe8e0220d5a5fa8bfd27",
+    "/gemini/code/research/rec_bias/LatentSteer/current/inputs/revision_v3/data/trainonly_v3/ml1m/popularity_train.parquet": "d6e7e176e21a091124f217f60e34f4a70fda3fa2fef62d32d0db690eb77d68f2",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/controllability_v2/protocol/design.json": "fdc36ea77b6eb0ac611cbfce7d950035c7b188ffa2e3b8e99a108d0de1c4a5b9",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/results/prepare/amazon_beauty/core55/Qwen3-4B/20261027T152423Z-a011e2e7/rows.parquet": "c948c9775a8b2fae9bb174d8ecc8c8e319dba9116764655da46334c74d83c801",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/results/prepare/amazon_beauty/core55/Qwen3-4B/20261027T152423Z-a011e2e7/metadata.npz": "613c1ed72c37aa6bd44443a1464beac764abd17224d588902d639e04a5426272",
+    "/gemini/code/research/rec_bias/LatentSteer/current/inputs/revision_v3/data/trainonly_v3/amazon_beauty/prompts.jsonl": "879c46170eb0476b1937681d856768c77b13cd77faec79060553e6913844aedf",
+    "/gemini/code/research/rec_bias/LatentSteer/current/inputs/revision_v3/data/trainonly_v3/amazon_beauty/popularity_train.parquet": "0dd7bbe37b5b3c03504551f0f105055de9f894233995d199bcdb2efb337c0d56",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/external_validation_v3/data/ml25m/rows.parquet": "d4c66d14f4934c7c4b792d03baf82e54af99582b5b09010198ad055658964d0f",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/external_validation_v3/data/ml25m/metadata.npz": "99ce08d97412aa5effff696393dde2b655b9e4ebd27818091a1ba3396ef5631d",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/external_validation_v3/data/ml25m/prompts.jsonl": "87dc4170b44ba26541563d45da5398708d3bd7c1aa89a0f967367522195f0f99",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/external_validation_v3/data/ml25m/popularity_train.parquet": "e1c737a9fad783b8e77a80ad59187c04ce3b8305c5fc77c1aa81ebc404cd28c3",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/external_validation_v3/protocol/design.json": "9b960f0b5bff85a001a449942a7139a124846abcc48df5eeaeb89bc867a6e29a",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/external_validation_v3/data/steam/rows.parquet": "6b417d23fa92902b40da1163a9d8049e5ee0e49f8b30cb4af38b995bff0b38e4",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/external_validation_v3/data/steam/metadata.npz": "8b652bc3caec32f719e289c0646fdee8e0e23404dc38dee3b1d373cbfbc84b40",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/external_validation_v3/data/steam/prompts.jsonl": "9236bce91982a365083b909f58af188d57bd8f7c6b079340b8d3af3a0826d134",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/external_validation_v3/data/steam/popularity_train.parquet": "57300fe723fb27be4683d3456ede9597854bba5a25a1a926928e9f67cf01f1a0"
+  },
+  "input_audit_sha256": "a60ededf20be61333573a2744990a95fdcaf65b2840131ce63d797fb24d67322",
+  "sampling_bias_sha256": "72ec53791c0c5d4c60a7f566716b85498ac9fe7d1851f0b661582fb7ba528731",
+  "smoke": {
+    "ml1m": {
+      "Qwen3-8B": {
+        "contexts": 3,
+        "undefined": 0,
+        "outcomes": 15
+      },
+      "Llama-3.1-8B-Instruct": {
+        "contexts": 3,
+        "undefined": 0,
+        "outcomes": 15
+      }
+    },
+    "amazon_beauty": {
+      "Qwen3-8B": {
+        "contexts": 3,
+        "undefined": 0,
+        "outcomes": 15
+      },
+      "Llama-3.1-8B-Instruct": {
+        "contexts": 3,
+        "undefined": 0,
+        "outcomes": 15
+      }
+    },
+    "ml25m": {
+      "Qwen3-8B": {
+        "contexts": 3,
+        "undefined": 0,
+        "outcomes": 15
+      },
+      "Llama-3.1-8B-Instruct": {
+        "contexts": 3,
+        "undefined": 0,
+        "outcomes": 15
+      }
+    },
+    "steam": {
+      "Qwen3-8B": {
+        "contexts": 3,
+        "undefined": 0,
+        "outcomes": 15
+      },
+      "Llama-3.1-8B-Instruct": {
+        "contexts": 3,
+        "undefined": 0,
+        "outcomes": 15
+      }
+    }
+  },
+  "model_files": {
+    "/gemini/data-1/Qwen3-8B/model-00001-of-00005.safetensors": {
+      "size": 3996250744,
+      "mtime_ns": 1746111662024229000
+    },
+    "/gemini/data-1/Qwen3-8B/model-00002-of-00005.safetensors": {
+      "size": 3993160032,
+      "mtime_ns": 1746110165389600000
+    },
+    "/gemini/data-1/Qwen3-8B/model-00003-of-00005.safetensors": {
+      "size": 3959604768,
+      "mtime_ns": 1746110395060167000
+    },
+    "/gemini/data-1/Qwen3-8B/model-00004-of-00005.safetensors": {
+      "size": 3187841392,
+      "mtime_ns": 1746110387695402000
+    },
+    "/gemini/data-1/Qwen3-8B/model-00005-of-00005.safetensors": {
+      "size": 1244659840,
+      "mtime_ns": 1746109570027842000
+    },
+    "/gemini/data-1/Qwen3-8B/config.json": {
+      "size": 728,
+      "mtime_ns": 1746109236977157000
+    },
+    "/gemini/data-1/Qwen3-8B/tokenizer_config.json": {
+      "size": 9732,
+      "mtime_ns": 1758912587622103000
+    },
+    "/gemini/data-1/Llama-3.1-8B-Instruct/model-00001-of-00004.safetensors": {
+      "size": 4976698672,
+      "mtime_ns": 1774015353488492000
+    },
+    "/gemini/data-1/Llama-3.1-8B-Instruct/model-00002-of-00004.safetensors": {
+      "size": 4999802720,
+      "mtime_ns": 1774015386033419000
+    },
+    "/gemini/data-1/Llama-3.1-8B-Instruct/model-00003-of-00004.safetensors": {
+      "size": 4915916176,
+      "mtime_ns": 1774015312540516000
+    },
+    "/gemini/data-1/Llama-3.1-8B-Instruct/model-00004-of-00004.safetensors": {
+      "size": 1168138808,
+      "mtime_ns": 1774015170884244000
+    },
+    "/gemini/data-1/Llama-3.1-8B-Instruct/config.json": {
+      "size": 855,
+      "mtime_ns": 1774015087986101000
+    },
+    "/gemini/data-1/Llama-3.1-8B-Instruct/tokenizer_config.json": {
+      "size": 55351,
+      "mtime_ns": 1774015089169032000
+    }
+  },
+  "reference": "frozen controllability_v2/external_validation_v3 K20 prefill",
+  "selected_evaluation_users_per_dataset": 128,
+  "selected_permutations_per_user": 3,
+  "arms": [
+    "k10_prefill",
+    "k20_generation",
+    "k10_generation"
+  ]
+}

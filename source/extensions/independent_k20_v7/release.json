@@ -1,0 +1,199 @@
+{
+  "evaluation_users": 1376,
+  "smoke_users": 8,
+  "eligible_unused_users": 153628,
+  "brier_target": 0.003,
+  "power": 0.8,
+  "comparisons": 4,
+  "fits": {
+    "Qwen3-8B": {
+      "fit_users": 144,
+      "pilot_sd": 0.03297885520015598,
+      "required_users": 1348
+    },
+    "Llama-3.1-8B-Instruct": {
+      "fit_users": 248,
+      "pilot_sd": 0.01995192982524649,
+      "required_users": 494
+    }
+  },
+  "engine_release_sha256": "05e9a24d473691e85195126b5d1027789aead1ca48f4bd9a621cd5bbce2036a0",
+  "engine_sources": {
+    "extension": {
+      "code/analyze_extension.py": "6d7f9c912f32751bda2aac3a97bf668320c7a4183188c1caf039e623fd71ddc1",
+      "code/experiment.py": "f94678e405c8368f167a9482282181c4f48c939ae43c0c93534ff0faa79f8062",
+      "code/fixtures.py": "fb6c18b2fc615f8dd50b750f54cb16d4fa5431cec886932794a5bfbdeeded147",
+      "code/freeze.py": "41208601c1d7bcd2763785e26a77354e472b65e6796bf3cf53c6d2777e94ed20",
+      "code/lib.py": "91d15530973d0b7456e0cad70c944fb082d27f6d65902be834a0521e29603dd9",
+      "code/pipeline.py": "9dc3e576f6e957a8e077db7b89e386154a1fa3761b3ac6ca418915825773761c",
+      "code/prepare.py": "ff427591f5d67af89d8d56b2b967f47bfed283d8bc6ed748732bae08cc0dbb13",
+      "code/release_test.py": "b0f33d24dea2394ac7eea1027ccc333e22adb8630c499c1b91275bf990b62e83"
+    },
+    "reused": {
+      "code/common.py": "25a77532b3f884193fe23a263968775e3974364643e25f7fdf86b13f90a10f17",
+      "code/geometry.py": "45a6544a46a282ed1a1ea87c88a892904b133ac72fa63665db7044af98ee2fd4",
+      "code/live.py": "37942b9ab8736c8422e01f7670fbd549c08cd5ba1747acce352c67ab073555d4",
+      "code/suffix_execution.py": "a91a5feba6ee20b42f38b5c0019f12bc5956924594958f9ab9bc8f763f2f04d2",
+      "engineering/controller_math.py": "edf265c3283fa183dbec18fecd62ea1e7a86db7561ebc7bed6643289ddd61bab",
+      "engineering/run_endpoint_controller.py": "5270989ade5e126fc41492b5ea5c50b6bc5078b595c750926ff477af02d51b1b"
+    },
+    "validation": {
+      "verify_analysis_fixture.py": "4498cbc1dd6b0235c2450ddaee9c2f96afdab5a75ed7da13d1ab117981f61012",
+      "verify_primary_profile_fixture.py": "0cee9123f4fc92283ee5a9d941bb052f356fa5e90999d969545726845452d9c2",
+      "verify_commits.py": "0811eeeaf7df80f102c9fbc2606a247b75e6c8567a28565dfde4d41f33d37505",
+      "audit_watch.py": "e18d103d5659c92969ca9b0275d18779ddb281db869f14a581b836d7cee661dc"
+    },
+    "plan": "9236a1bcbfacf8b6da2741cd0c4f0e2ac9c633d22d0b390920d93452dbcad10b"
+  },
+  "budget": 0.05,
+  "trust_radius": 0.005,
+  "updates": 10,
+  "epsilon": 0.01,
+  "strict_margin": 0.25,
+  "files": {
+    "prepare_validation.py": "09fe736c6856158bc15dc9622a328840e03bc7046d02bfd69c95b5e2de52300c",
+    "run_validation.py": "f3a037570c2c5fe789e190186b8c1063627b82919c4ed29220d5d20d3d4f0b10",
+    "analyze_validation.py": "b0f6ecc33e11f11bdff4d96fbd8db3e910d1a0929598598d579e46d016608fb2",
+    "cohort.jsonl": "ad84c4b8960a52c14033866e4647b222dfc9b394d101f4e834c8528cde5eeb71",
+    "Qwen3-8B.joblib": "7bae7e9ab94361d08d40592248738f45bf04f4fc5bb5050d519eefc6bc982688",
+    "Llama-3.1-8B-Instruct.joblib": "75d75c2ef4d313dadae41c61fe82534ba04a35f7d92b132fee02d17089cad5ac"
+  },
+  "model_files": {
+    "/gemini/data-1/Qwen3-8B/model-00001-of-00005.safetensors": {
+      "size": 3996250744,
+      "mtime_ns": 1746111662024229000
+    },
+    "/gemini/data-1/Qwen3-8B/model-00004-of-00005.safetensors": {
+      "size": 3187841392,
+      "mtime_ns": 1746110387695402000
+    },
+    "/gemini/data-1/Qwen3-8B/README.md": {
+      "size": 16660,
+      "mtime_ns": 1758912587689302000
+    },
+    "/gemini/data-1/Qwen3-8B/model-00003-of-00005.safetensors": {
+      "size": 3959604768,
+      "mtime_ns": 1746110395060167000
+    },
+    "/gemini/data-1/Qwen3-8B/LICENSE": {
+      "size": 11343,
+      "mtime_ns": 1758912587620653000
+    },
+    "/gemini/data-1/Qwen3-8B/vocab.json": {
+      "size": 2776833,
+      "mtime_ns": 1746109246429551000
+    },
+    "/gemini/data-1/Qwen3-8B/config.json": {
+      "size": 728,
+      "mtime_ns": 1746109236977157000
+    },
+    "/gemini/data-1/Qwen3-8B/model.safetensors.index.json": {
+      "size": 32878,
+      "mtime_ns": 1746109241621796000
+    },
+    "/gemini/data-1/Qwen3-8B/tokenizer_config.json": {
+      "size": 9732,
+      "mtime_ns": 1758912587622103000
+    },
+    "/gemini/data-1/Qwen3-8B/configuration.json": {
+      "size": 73,
+      "mtime_ns": 1746109237280048000
+    },
+    "/gemini/data-1/Qwen3-8B/generation_config.json": {
+      "size": 239,
+      "mtime_ns": 1746109237280069000
+    },
+    "/gemini/data-1/Qwen3-8B/.msc": {
+      "size": 1178,
+      "mtime_ns": 1758913957817107987
+    },
+    "/gemini/data-1/Qwen3-8B/.mv": {
+      "size": 36,
+      "mtime_ns": 1758938457748965000
+    },
+    "/gemini/data-1/Qwen3-8B/model-00002-of-00005.safetensors": {
+      "size": 3993160032,
+      "mtime_ns": 1746110165389600000
+    },
+    "/gemini/data-1/Qwen3-8B/tokenizer.json.bak": {
+      "size": 11422654,
+      "mtime_ns": 1746109242677208000
+    },
+    "/gemini/data-1/Qwen3-8B/model-00005-of-00005.safetensors": {
+      "size": 1244659840,
+      "mtime_ns": 1746109570027842000
+    },
+    "/gemini/data-1/Qwen3-8B/merges.txt": {
+      "size": 1671853,
+      "mtime_ns": 1746109237248621000
+    },
+    "/gemini/data-1/Qwen3-8B/tokenizer.json": {
+      "size": 11422654,
+      "mtime_ns": 1781413530716393000
+    },
+    "/gemini/data-1/Llama-3.1-8B-Instruct/special_tokens_map.json": {
+      "size": 296,
+      "mtime_ns": 1774015088805571000
+    },
+    "/gemini/data-1/Llama-3.1-8B-Instruct/model-00002-of-00004.safetensors": {
+      "size": 4999802720,
+      "mtime_ns": 1774015386033419000
+    },
+    "/gemini/data-1/Llama-3.1-8B-Instruct/README.md": {
+      "size": 44044,
+      "mtime_ns": 1774015088620294000
+    },
+    "/gemini/data-1/Llama-3.1-8B-Instruct/LICENSE": {
+      "size": 7627,
+      "mtime_ns": 1774015087997117000
+    },
+    "/gemini/data-1/Llama-3.1-8B-Instruct/config.json": {
+      "size": 855,
+      "mtime_ns": 1774015087986101000
+    },
+    "/gemini/data-1/Llama-3.1-8B-Instruct/model.safetensors.index.json": {
+      "size": 23950,
+      "mtime_ns": 1774015088398373000
+    },
+    "/gemini/data-1/Llama-3.1-8B-Instruct/tokenizer_config.json": {
+      "size": 55351,
+      "mtime_ns": 1774015089169032000
+    },
+    "/gemini/data-1/Llama-3.1-8B-Instruct/configuration.json": {
+      "size": 2,
+      "mtime_ns": 1774015087974315000
+    },
+    "/gemini/data-1/Llama-3.1-8B-Instruct/model-00001-of-00004.safetensors": {
+      "size": 4976698672,
+      "mtime_ns": 1774015353488492000
+    },
+    "/gemini/data-1/Llama-3.1-8B-Instruct/generation_config.json": {
+      "size": 184,
+      "mtime_ns": 1774015088036434000
+    },
+    "/gemini/data-1/Llama-3.1-8B-Instruct/.msc": {
+      "size": 1328,
+      "mtime_ns": 1774016053716771000
+    },
+    "/gemini/data-1/Llama-3.1-8B-Instruct/.mv": {
+      "size": 36,
+      "mtime_ns": 1774016053726515000
+    },
+    "/gemini/data-1/Llama-3.1-8B-Instruct/USE_POLICY.md": {
+      "size": 4691,
+      "mtime_ns": 1774015089483653000
+    },
+    "/gemini/data-1/Llama-3.1-8B-Instruct/model-00004-of-00004.safetensors": {
+      "size": 1168138808,
+      "mtime_ns": 1774015170884244000
+    },
+    "/gemini/data-1/Llama-3.1-8B-Instruct/model-00003-of-00004.safetensors": {
+      "size": 4915916176,
+      "mtime_ns": 1774015312540516000
+    },
+    "/gemini/data-1/Llama-3.1-8B-Instruct/tokenizer.json": {
+      "size": 9085657,
+      "mtime_ns": 1774015090345852000
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "dataset": "ml1m",
+  "model": "Llama-3.1-8B-Instruct",
+  "choices": {
+    "0.02": {
+      "projected_dose": 0.02,
+      "penalty_method": "penalty_1",
+      "dose_calibration_success": 0.1111111111111111,
+      "penalty_calibration_success": 0.11904761904761904
+    },
+    "0.05": {
+      "projected_dose": 0.02,
+      "penalty_method": "penalty_1",
+      "dose_calibration_success": 0.1111111111111111,
+      "penalty_calibration_success": 0.14682539682539683
+    }
+  },
+  "hard_rule_thresholds": {
+    "margin_cost": 0.020351700024827408,
+    "role_cost": 0.02923416971578256,
+    "margin_match_role_coverage": 0.028658756047472412
+  },
+  "training_users": 252,
+  "training_strict_contexts": 227,
+  "event_users": 162,
+  "gated_contexts": 598,
+  "in_sample_metrics_for_diagnostics_only": {
+    "base": {
+      "brier": 0.0634287733426935,
+      "auc": 0.970503734916683,
+      "average_precision": 0.9369838056418434
+    },
+    "aug": {
+      "brier": 0.06066385889608141,
+      "auc": 0.9731102653997654,
+      "average_precision": 0.9437533388165885
+    }
+  },
+  "fallback": {
+    "base": false,
+    "aug": false
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "version": "conditions_extension_v2_frozen",
+  "created_utc": "2026-10-30T14:19:17.702956+00:00",
+  "sources": {
+    "extension": {
+      "code/analyze_extension.py": "cadaab6d5410ff5ed954a3a231eed50a777cab88536c224885b8179fa8fa1066",
+      "code/experiment.py": "b485aadb63854271225eb5a3215e173870e783a61a0be8a328d662235aa10c32",
+      "code/fixtures.py": "aa83005015e9a2b2c997a9b56f7a02a8e49062fe46e7e9c1a03d8863e885d519",
+      "code/freeze.py": "8ba710d59c417310fd213fce60a3432bfbbc2766e18b2149e8f08a23017c1018",
+      "code/lib.py": "430569282e5757b995bee5c077b88092267a34cb3be7e3a29fddd103c4d8f060",
+      "code/pipeline.py": "56fbff6b7d35be3aeb621a9017409357b3d7cb89654f255d747ad78229ce0748",
+      "code/prepare.py": "60716db416d0e5ced2e0db088363e1639afc041a108f39a1d09215d4d1259b6e",
+      "code/release_test.py": "1fad24719214162323bfaa3d3184690f898146d27a8808b9721a4e759ca4c28c"
+    },
+    "reused": {
+      "code/common.py": "25a77532b3f884193fe23a263968775e3974364643e25f7fdf86b13f90a10f17",
+      "code/geometry.py": "45a6544a46a282ed1a1ea87c88a892904b133ac72fa63665db7044af98ee2fd4",
+      "code/live.py": "37942b9ab8736c8422e01f7670fbd549c08cd5ba1747acce352c67ab073555d4",
+      "code/suffix_execution.py": "a91a5feba6ee20b42f38b5c0019f12bc5956924594958f9ab9bc8f763f2f04d2",
+      "engineering/controller_math.py": "edf265c3283fa183dbec18fecd62ea1e7a86db7561ebc7bed6643289ddd61bab",
+      "engineering/run_endpoint_controller.py": "5270989ade5e126fc41492b5ea5c50b6bc5078b595c750926ff477af02d51b1b"
+    },
+    "plan": "21839f011df4535559a27a6a65a64360fbef22f6450320cd970a82542a80e241"
+  },
+  "design_sha256": "fdc36ea77b6eb0ac611cbfce7d950035c7b188ffa2e3b8e99a108d0de1c4a5b9",
+  "input_hashes": {
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/results/prepare/ml1m/core55/Qwen3-4B/20261027T152352Z-760fe63c/rows.parquet": "67184be57e470a4bef76b1936da5d3a8a89c18bdd361d2d54f1261916aef500a",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/results/prepare/ml1m/core55/Qwen3-4B/20261027T152352Z-760fe63c/metadata.npz": "79ee3d239fd71c31edc44fc4f7b455ed0e4b180b66940ffc3074186aa99bcdf2",
+    "/gemini/code/research/rec_bias/LatentSteer/current/inputs/revision_v3/data/trainonly_v3/ml1m/prompts.jsonl": "26ae181e4cbffac4cf56cf8dc6ed37c64e9ad4d4fd94fe8e0220d5a5fa8bfd27",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/results/prepare/amazon_beauty/core55/Qwen3-4B/20261027T152423Z-a011e2e7/rows.parquet": "c948c9775a8b2fae9bb174d8ecc8c8e319dba9116764655da46334c74d83c801",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/results/prepare/amazon_beauty/core55/Qwen3-4B/20261027T152423Z-a011e2e7/metadata.npz": "613c1ed72c37aa6bd44443a1464beac764abd17224d588902d639e04a5426272",
+    "/gemini/code/research/rec_bias/LatentSteer/current/inputs/revision_v3/data/trainonly_v3/amazon_beauty/prompts.jsonl": "879c46170eb0476b1937681d856768c77b13cd77faec79060553e6913844aedf",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/controllability_v2/PLAN.md": "21839f011df4535559a27a6a65a64360fbef22f6450320cd970a82542a80e241",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/controllability_v2/protocol/design.json": "fdc36ea77b6eb0ac611cbfce7d950035c7b188ffa2e3b8e99a108d0de1c4a5b9"
+  },
+  "model_files": {
+    "/gemini/data-1/Qwen3-8B/model-00001-of-00005.safetensors": {
+      "sha256": "31d6a825ae35f11fb85b195b4c42c146c051e446433125a215336abdf95cbf5f",
+      "size": 3996250744,
+      "mtime_ns": 1746111662024229000
+    },
+    "/gemini/data-1/Qwen3-8B/model-00002-of-00005.safetensors": {
+      "sha256": "5991236cea6fe21f3d43cab0f0e84448734fbbe0789816202989f2ddc9d18282",
+      "size": 3993160032,
+      "mtime_ns": 1746110165389600000
+    },
+    "/gemini/data-1/Qwen3-8B/model-00003-of-00005.safetensors": {
+      "sha256": "c5185c4794be2d8a9784d5753c9922db38df478ce11f9ed0b415b7304d896836",
+      "size": 3959604768,
+      "mtime_ns": 1746110395060167000
+    },
+    "/gemini/data-1/Qwen3-8B/model-00004-of-00005.safetensors": {
+      "sha256": "b5ee7de71fbf17db3d5704e0c8f2bc7d005ca9e1d7ca2aeb19827b0cfcaa917a",
+      "size": 3187841392,
+      "mtime_ns": 1746110387695402000
+    },
+    "/gemini/data-1/Qwen3-8B/model-00005-of-00005.safetensors": {
+      "sha256": "20c2d6366ab85c90786ccdd829cd2b9e7d30ef3b2ebbb998280e7e4014b542ff",
+      "size": 1244659840,
+      "mtime_ns": 1746109570027842000
+    },
+    "/gemini/data-1/Qwen3-8B/config.json": {
+      "sha256": "f7c4eadfbbf522470667b797a3c89be2524832d2d599797248dc304fff447c30",
+      "size": 728,
+      "mtime_ns": 1746109236977157000
+    },
+    "/gemini/data-1/Qwen3-8B/tokenizer.json": {
+      "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+      "size": 11422654,
+      "mtime_ns": 1781413530716393000
+    },
+    "/gemini/data-1/Qwen3-8B/tokenizer_config.json": {
+      "sha256": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101",
+      "size": 9732,
+      "mtime_ns": 1758912587622103000
+    },
+    "/gemini/data-1/Qwen3-8B/model.safetensors.index.json": {
+      "sha256": "f9fdbcb91c23971c13ec5d5f2573d2349e8f61f2f049371ec699281748fdb1bc",
+      "size": 32878,
+      "mtime_ns": 1746109241621796000
+    },
+    "/gemini/data-1/Llama-3.1-8B-Instruct/model-00001-of-00004.safetensors": {
+      "sha256": "2b1879f356aed350030bb40eb45ad362c89d9891096f79a3ab323d3ba5607668",
+      "size": 4976698672,
+      "mtime_ns": 1774015353488492000
+    },
+    "/gemini/data-1/Llama-3.1-8B-Instruct/model-00002-of-00004.safetensors": {
+      "sha256": "09d433f650646834a83c580877bd60c6d1f88f7755305c12576b5c7058f9af15",
+      "size": 4999802720,
+      "mtime_ns": 1774015386033419000
+    },
+    "/gemini/data-1/Llama-3.1-8B-Instruct/model-00003-of-00004.safetensors": {
+      "sha256": "fc1cdddd6bfa91128d6e94ee73d0ce62bfcdb7af29e978ddcab30c66ae9ea7fa",
+      "size": 4915916176,
+      "mtime_ns": 1774015312540516000
+    },
+    "/gemini/data-1/Llama-3.1-8B-Instruct/model-00004-of-00004.safetensors": {
+      "sha256": "92ecfe1a2414458b4821ac8c13cf8cb70aed66b5eea8dc5ad9eeb4ff309d6d7b",
+      "size": 1168138808,
+      "mtime_ns": 1774015170884244000
+    },
+    "/gemini/data-1/Llama-3.1-8B-Instruct/config.json": {
+      "sha256": "29e4c210b0d6ac178b16b2a255a568bdb23b581e50ca1ef6a6d071dd85704e6e",
+      "size": 855,
+      "mtime_ns": 1774015087986101000
+    },
+    "/gemini/data-1/Llama-3.1-8B-Instruct/tokenizer.json": {
+      "sha256": "79e3e522635f3171300913bb421464a87de6222182a0570b9b2ccba2a964b2b4",
+      "size": 9085657,
+      "mtime_ns": 1774015090345852000
+    },
+    "/gemini/data-1/Llama-3.1-8B-Instruct/tokenizer_config.json": {
+      "sha256": "177c7b61e616fecb84c17ce0591acb92c6c4d60e9ac5ababfb940ff23bbcd424",
+      "size": 55351,
+      "mtime_ns": 1774015089169032000
+    },
+    "/gemini/data-1/Llama-3.1-8B-Instruct/model.safetensors.index.json": {
+      "sha256": "146776fce3f6db1103aa6f249e65ee5544c5923ce6f971b092eee79aa6e5d37b",
+      "size": 23950,
+      "mtime_ns": 1774015088398373000
+    }
+  },
+  "cpu_fixtures_sha256": "f6363799e1db1b6537ca29d82bdd592783383e25d9cc9010543203b4dd9de460",
+  "native_gpu_smokes": [
+    {
+      "record": "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/controllability_v2/outputs/smoke/ml1m/Qwen3-8B/4da2486c4502/run_record.json",
+      "sha256": "952c1f649dec54487226eac20897488f2103e741800a5a150f9b2819494b90a3",
+      "contexts": 1
+    },
+    {
+      "record": "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/controllability_v2/outputs/smoke/ml1m/Llama-3.1-8B-Instruct/887422093f9c/run_record.json",
+      "sha256": "43c8c7eb42e8f155c32bef03fe0439a62d7f7555062a647903c07c61e48890e0",
+      "contexts": 1
+    },
+    {
+      "record": "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/controllability_v2/outputs/smoke/amazon_beauty/Qwen3-8B/dce5373dd29f/run_record.json",
+      "sha256": "ddc1e72802a4ee77fe776a0ba4947f2a9034ff3e8d59211fac53dfa2dd48a9a6",
+      "contexts": 1
+    },
+    {
+      "record": "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/controllability_v2/outputs/smoke/amazon_beauty/Llama-3.1-8B-Instruct/a299d75d48b8/run_record.json",
+      "sha256": "05751446ca19183accb2960899711b8bdd56cb24d80cebc13c586506ec69faed",
+      "contexts": 1
+    }
+  ],
+  "historical_qualification_release_sha256": "bb9cf95242954c936ac67d47d5c93428441954d94b8d09ac6662048bd3a1d87f",
+  "original_test_opened": false,
+  "independent_external_data": false,
+  "final_evaluation_source": "original test; locked until calibration_release and test_release",
+  "calibration_changes_after_evaluation": false,
+  "environment": {
+    "python": "3.12.3 (main, Jun 19 2026, 12:46:00) [GCC 13.3.0]",
+    "platform": "Linux-5.15.0-94-generic-x86_64-with-glibc2.39",
+    "libraries": {
+      "numpy": "2.3.5",
+      "scipy": "1.18.1",
+      "pandas": "3.0.5",
+      "pyarrow": "25.0.1",
+      "scikit-learn": "1.9.0",
+      "torch": "2.13.0",
+      "transformers": "5.15.1",
+      "safetensors": "0.8.0"
+    },
+    "cuda_available": true,
+    "deterministic_algorithms": false,
+    "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+    "cuda_matmul_TF32_allowed": false,
+    "cuda_device_count": 1,
+    "gpus": [
+      "NVIDIA A800-SXM4-80GB"
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "dataset": "steam",
+  "model": "Qwen3-8B",
+  "choices": {
+    "0.02": {
+      "projected_dose": 0.0025,
+      "penalty_method": "penalty_1",
+      "dose_calibration_success": 0.0030864197530864196,
+      "penalty_calibration_success": 0.007716049382716049
+    },
+    "0.05": {
+      "projected_dose": 0.0025,
+      "penalty_method": "penalty_1",
+      "dose_calibration_success": 0.0030864197530864196,
+      "penalty_calibration_success": 0.007716049382716049
+    }
+  },
+  "hard_rule_thresholds": {
+    "margin_cost": 0.003498394210316989,
+    "role_cost": 0.00925492552060841,
+    "margin_match_role_coverage": 0.008821581375365794
+  },
+  "training_users": 216,
+  "training_strict_contexts": 49,
+  "event_users": 43,
+  "gated_contexts": 195,
+  "in_sample_metrics_for_diagnostics_only": {
+    "base": {
+      "brier": 0.03138414043244525,
+      "auc": 0.9801710333549114,
+      "average_precision": 0.7968766799334952
+    },
+    "aug": {
+      "brier": 0.029734327666360878,
+      "auc": 0.9812272154270724,
+      "average_precision": 0.8010721197715984
+    }
+  },
+  "fallback": {
+    "base": false,
+    "aug": false
+  }
+}

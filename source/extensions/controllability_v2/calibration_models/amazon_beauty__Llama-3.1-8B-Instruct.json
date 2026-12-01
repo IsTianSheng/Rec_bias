@@ -1,0 +1,43 @@
+{
+  "dataset": "amazon_beauty",
+  "model": "Llama-3.1-8B-Instruct",
+  "choices": {
+    "0.02": {
+      "projected_dose": 0.02,
+      "penalty_method": "penalty_10",
+      "dose_calibration_success": 0.08203125,
+      "penalty_calibration_success": 0.07942708333333333
+    },
+    "0.05": {
+      "projected_dose": 0.02,
+      "penalty_method": "penalty_1",
+      "dose_calibration_success": 0.08203125,
+      "penalty_calibration_success": 0.09244791666666666
+    }
+  },
+  "hard_rule_thresholds": {
+    "margin_cost": 0.019372787771666334,
+    "role_cost": 0.03368490451833576,
+    "margin_match_role_coverage": 0.027036433515390507
+  },
+  "training_users": 256,
+  "training_strict_contexts": 150,
+  "event_users": 117,
+  "gated_contexts": 546,
+  "in_sample_metrics_for_diagnostics_only": {
+    "base": {
+      "brier": 0.048487473869999534,
+      "auc": 0.9772168284789644,
+      "average_precision": 0.9066197004184923
+    },
+    "aug": {
+      "brier": 0.044193776977175026,
+      "auc": 0.9806148867313917,
+      "average_precision": 0.9231084275528678
+    }
+  },
+  "fallback": {
+    "base": false,
+    "aug": false
+  }
+}

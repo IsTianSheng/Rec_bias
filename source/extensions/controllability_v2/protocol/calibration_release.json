@@ -1,0 +1,37 @@
+{
+  "created_utc": "2026-10-31T09:59:43.962491+00:00",
+  "extension_release_sha256": "5e88fc0d73cbc41872efc9f368a778e9fae4476758807adf5e036a901dd2ac2a",
+  "sources": {
+    "extension": {
+      "code/analyze_extension.py": "cadaab6d5410ff5ed954a3a231eed50a777cab88536c224885b8179fa8fa1066",
+      "code/experiment.py": "b485aadb63854271225eb5a3215e173870e783a61a0be8a328d662235aa10c32",
+      "code/fixtures.py": "aa83005015e9a2b2c997a9b56f7a02a8e49062fe46e7e9c1a03d8863e885d519",
+      "code/freeze.py": "8ba710d59c417310fd213fce60a3432bfbbc2766e18b2149e8f08a23017c1018",
+      "code/lib.py": "430569282e5757b995bee5c077b88092267a34cb3be7e3a29fddd103c4d8f060",
+      "code/pipeline.py": "56fbff6b7d35be3aeb621a9017409357b3d7cb89654f255d747ad78229ce0748",
+      "code/prepare.py": "60716db416d0e5ced2e0db088363e1639afc041a108f39a1d09215d4d1259b6e",
+      "code/release_test.py": "1fad24719214162323bfaa3d3184690f898146d27a8808b9721a4e759ca4c28c"
+    },
+    "reused": {
+      "code/common.py": "25a77532b3f884193fe23a263968775e3974364643e25f7fdf86b13f90a10f17",
+      "code/geometry.py": "45a6544a46a282ed1a1ea87c88a892904b133ac72fa63665db7044af98ee2fd4",
+      "code/live.py": "37942b9ab8736c8422e01f7670fbd549c08cd5ba1747acce352c67ab073555d4",
+      "code/suffix_execution.py": "a91a5feba6ee20b42f38b5c0019f12bc5956924594958f9ab9bc8f763f2f04d2",
+      "engineering/controller_math.py": "edf265c3283fa183dbec18fecd62ea1e7a86db7561ebc7bed6643289ddd61bab",
+      "engineering/run_endpoint_controller.py": "5270989ade5e126fc41492b5ea5c50b6bc5078b595c750926ff477af02d51b1b"
+    },
+    "plan": "21839f011df4535559a27a6a65a64360fbef22f6450320cd970a82542a80e241"
+  },
+  "fit_partition": "calibration only; no evaluation outcomes read",
+  "files": {
+    "outputs/calibration_models/amazon_beauty__Llama-3.1-8B-Instruct.joblib": "b526c2c4079b5de4bf455b38cea31ffec00631189c3c0a9f8c1cb1ce55c06ed2",
+    "outputs/calibration_models/amazon_beauty__Llama-3.1-8B-Instruct.json": "4cf47758b967ccfb4ec42d969a975235acbc2206d47b6ece9ae61483f71f029b",
+    "outputs/calibration_models/amazon_beauty__Qwen3-8B.joblib": "80b9370d141fe48287dec1f4ce935ca760a49d628024f91d8309b3fd027075cc",
+    "outputs/calibration_models/amazon_beauty__Qwen3-8B.json": "c2f4e134d08815d41dbc74579ba64661dab25e13643a58179059910551c01420",
+    "outputs/calibration_models/calibration_summary.json": "5f2b6f6249b86a296b57b2562dd4f927e959a38ac95fb60d7257aa20aef6b763",
+    "outputs/calibration_models/ml1m__Llama-3.1-8B-Instruct.joblib": "9f39d754be24bbdcaf3acd95f8e98b0f09c3a92414a8c574ffdc3b6a739ec3b8",
+    "outputs/calibration_models/ml1m__Llama-3.1-8B-Instruct.json": "0e59f6782a5c0c4f96ad1a82ebd5c5cbbab0db0557b31959300a92eb35b808bb",
+    "outputs/calibration_models/ml1m__Qwen3-8B.joblib": "dd3ec209f6fa7f99f02eeea94df265a8cad1452f213d62e7f34778c52eca39e0",
+    "outputs/calibration_models/ml1m__Qwen3-8B.json": "0409c716dec8ff330a86cbe5281a8438c3462f97df30ffc938d66d0cf03f5688"
+  }
+}

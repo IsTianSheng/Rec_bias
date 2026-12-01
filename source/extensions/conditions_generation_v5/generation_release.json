@@ -1,0 +1,18 @@
+{
+  "created_utc": "2026-11-06T05:41:45.520134+00:00",
+  "source_hashes": {
+    "extensions/conditions_generation_v5/PLAN.md": "4c55077a27cfd63ed3422439d94d7d75ee40d9b7acc76369d9a00b20819ccb63",
+    "extensions/conditions_generation_v5/answer_parser.py": "1100e3716929ee7b85782ddd0423aa553892f3d81ebcfda8d0ff545b793c6a84",
+    "extensions/conditions_generation_v5/generate_answers.py": "3d29e6c5342e841f2178554b818e42be4b69425d0f41510a212e148451c62d75",
+    "extensions/interface_scale_v4/release.json": "487b9cd8c43a0bee0df2ead3c55f05185fccd36b818a9419fd527d8a7fc69a3e",
+    "extensions/interface_scale_v4/audit_evaluation.json": "486e1677c0b60a306a4136a5642c900e57ce032a8d63615a17c5f355fbb4493e"
+  },
+  "v4_release_sha256": "487b9cd8c43a0bee0df2ead3c55f05185fccd36b818a9419fd527d8a7fc69a3e",
+  "arms": [
+    "k20_generation",
+    "k10_generation"
+  ],
+  "max_new_tokens": 256,
+  "decoding": "greedy, prefill-only edit, cached continuation",
+  "parsers": "frozen answer_parser.py strict and secondary"
+}

@@ -1,0 +1,208 @@
+{
+  "version": "external_validation_v3_frozen",
+  "created_utc": "2026-11-02T17:20:26.288891+00:00",
+  "sources": {
+    "extension": {
+      "code/analyze_extension.py": "6d7f9c912f32751bda2aac3a97bf668320c7a4183188c1caf039e623fd71ddc1",
+      "code/experiment.py": "f94678e405c8368f167a9482282181c4f48c939ae43c0c93534ff0faa79f8062",
+      "code/fixtures.py": "fb6c18b2fc615f8dd50b750f54cb16d4fa5431cec886932794a5bfbdeeded147",
+      "code/freeze.py": "41208601c1d7bcd2763785e26a77354e472b65e6796bf3cf53c6d2777e94ed20",
+      "code/lib.py": "91d15530973d0b7456e0cad70c944fb082d27f6d65902be834a0521e29603dd9",
+      "code/pipeline.py": "9dc3e576f6e957a8e077db7b89e386154a1fa3761b3ac6ca418915825773761c",
+      "code/prepare.py": "ff427591f5d67af89d8d56b2b967f47bfed283d8bc6ed748732bae08cc0dbb13",
+      "code/release_test.py": "b0f33d24dea2394ac7eea1027ccc333e22adb8630c499c1b91275bf990b62e83"
+    },
+    "reused": {
+      "code/common.py": "25a77532b3f884193fe23a263968775e3974364643e25f7fdf86b13f90a10f17",
+      "code/geometry.py": "45a6544a46a282ed1a1ea87c88a892904b133ac72fa63665db7044af98ee2fd4",
+      "code/live.py": "37942b9ab8736c8422e01f7670fbd549c08cd5ba1747acce352c67ab073555d4",
+      "code/suffix_execution.py": "a91a5feba6ee20b42f38b5c0019f12bc5956924594958f9ab9bc8f763f2f04d2",
+      "engineering/controller_math.py": "edf265c3283fa183dbec18fecd62ea1e7a86db7561ebc7bed6643289ddd61bab",
+      "engineering/run_endpoint_controller.py": "5270989ade5e126fc41492b5ea5c50b6bc5078b595c750926ff477af02d51b1b"
+    },
+    "validation": {
+      "verify_analysis_fixture.py": "4498cbc1dd6b0235c2450ddaee9c2f96afdab5a75ed7da13d1ab117981f61012",
+      "verify_primary_profile_fixture.py": "0cee9123f4fc92283ee5a9d941bb052f356fa5e90999d969545726845452d9c2",
+      "verify_commits.py": "0811eeeaf7df80f102c9fbc2606a247b75e6c8567a28565dfde4d41f33d37505",
+      "audit_watch.py": "e18d103d5659c92969ca9b0275d18779ddb281db869f14a581b836d7cee661dc"
+    },
+    "plan": "9236a1bcbfacf8b6da2741cd0c4f0e2ac9c633d22d0b390920d93452dbcad10b"
+  },
+  "design_sha256": "9b960f0b5bff85a001a449942a7139a124846abcc48df5eeaeb89bc867a6e29a",
+  "input_hashes": {
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/external_validation_v3/data/ml25m/rows.parquet": "d4c66d14f4934c7c4b792d03baf82e54af99582b5b09010198ad055658964d0f",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/external_validation_v3/data/ml25m/cohorts.json": "6763860d4650d18a3d0dfcaa4f1948dc9d609a7b12a8475e7e99eadd0d19ab64",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/external_validation_v3/data/ml25m/dataset_manifest.json": "a087374c3f6df9094cc320eb9efa25e5bcca2a20b7c39063a1e06818c6c586da",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/external_validation_v3/data/ml25m/test.parquet": "1f26741d937726c2a95881022d8c457cbcec94dcdea2a995522703a4ec89ba35",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/external_validation_v3/data/ml25m/candidate_sets.parquet": "fc18a9b029b1de7618347eebf27a6a0756ec0281648d9299d04259e6c809bdcc",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/external_validation_v3/data/ml25m/historical_users.json": "a844cd2bf3685d5c8cffbbba455b79fbe11042f79d89369b65e618ba013fbea9",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/external_validation_v3/data/ml25m/train.parquet": "0a8ba46ef4e9b9b056cdf9d8a55d32f829d17340aff7536f780248f7a7e4cdcc",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/external_validation_v3/data/ml25m/metadata.npz": "99ce08d97412aa5effff696393dde2b655b9e4ebd27818091a1ba3396ef5631d",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/external_validation_v3/data/ml25m/prompts.jsonl": "87dc4170b44ba26541563d45da5398708d3bd7c1aa89a0f967367522195f0f99",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/external_validation_v3/data/ml25m/popularity_train.parquet": "e1c737a9fad783b8e77a80ad59187c04ce3b8305c5fc77c1aa81ebc404cd28c3",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/external_validation_v3/data/ml25m/val.parquet": "53d8a22eb8c2a5a4c97034e9320b84f89d89c5d4132c86d699a81be14e455df7",
+    "/gemini/code/research/rec_bias/LatentSteer/archive/round-7/data/raw/ml-25m.zip": "8b21cfb7eb1706b4ec0aac894368d90acf26ebdfb6aced3ebd4ad5bd1eb9c6aa",
+    "/gemini/code/research/rec_bias/LatentSteer/archive/round-7/data/processed/ml25m/core55/train.parquet": "38be9342918a011e057561e308320b7937aa8c78eb52d7a126cdae0bc78376df",
+    "/gemini/code/research/rec_bias/LatentSteer/archive/round-7/data/processed/ml25m/core55/val.parquet": "ec85a0d0c099cfdfe01b2bc3f97d021f379c414182238b9baef8b66eef7ea0ac",
+    "/gemini/code/research/rec_bias/LatentSteer/archive/round-7/data/processed/ml25m/core55/test.parquet": "e8347f2e003e9cbd0439d5da31a22bb62d09ec4670cb362e241c568662a3236b",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/external_validation_v3/data/steam/rows.parquet": "6b417d23fa92902b40da1163a9d8049e5ee0e49f8b30cb4af38b995bff0b38e4",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/external_validation_v3/data/steam/cohorts.json": "a2c460033bb3d37a24ca287d3004a3a4dc5d649b396426ac0dfc75a627623fe1",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/external_validation_v3/data/steam/dataset_manifest.json": "bd05c88c1b078a4e8f217510708b6b17fa94dbd97629fe957a66baf1c32cfed0",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/external_validation_v3/data/steam/test.parquet": "d3de1179e2253048d13a27d05914deb7906ed956b2484bbe92c58aa6fcd9b50f",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/external_validation_v3/data/steam/candidate_sets.parquet": "e8fb32342500f79e80a5e35cdc8a13cf19c90df01a3fcb57d58e70963aab7df8",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/external_validation_v3/data/steam/historical_users.json": "43862673cd1afa5aa86c4b6fbaca398ddbd3034c74bc67b9a1acd572eb26f49b",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/external_validation_v3/data/steam/train.parquet": "1ad736bd6afed10df7b6f4ca39070bd2766e035183d11596592b2766be9b73ca",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/external_validation_v3/data/steam/metadata.npz": "8b652bc3caec32f719e289c0646fdee8e0e23404dc38dee3b1d373cbfbc84b40",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/external_validation_v3/data/steam/prompts.jsonl": "9236bce91982a365083b909f58af188d57bd8f7c6b079340b8d3af3a0826d134",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/external_validation_v3/data/steam/popularity_train.parquet": "57300fe723fb27be4683d3456ede9597854bba5a25a1a926928e9f67cf01f1a0",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/external_validation_v3/data/steam/val.parquet": "287ca55d166f82da181fd159a5e3515b1b0aa8b40fea647e4f3afc5ac75ef2e5",
+    "/gemini/code/research/rec_bias/LatentSteer/archive/round-7/data/raw/australian_user_reviews.json.gz": "a934bf74d8579bb25bc7bf24e652a87e2ccc91064e429a4cb4af5809178687a8",
+    "/gemini/code/research/rec_bias/LatentSteer/archive/round-7/data/raw/australian_users_items.json.gz": "0b329f79ddf450aba0aad923c8cb6d1affac0c98efaf70242d22fd10987a8d99",
+    "/gemini/code/research/rec_bias/LatentSteer/archive/round-7/data/processed/steam/core55/train.parquet": "185b6ee1a447cd25ad7775b55268ead6769724e4fe04599b7b7070a0470aba34",
+    "/gemini/code/research/rec_bias/LatentSteer/archive/round-7/data/processed/steam/core55/val.parquet": "c226e4a81621810927eb8e0272f1dd026a9dbd17e544fe49883b9bbfecde6887",
+    "/gemini/code/research/rec_bias/LatentSteer/archive/round-7/data/processed/steam/core55/test.parquet": "294c8867da87cab2ada8ebd91d080c6d86da0b073338a10a95e1a308a6a830e1",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/external_validation_v3/protocol/steam_strict5_availability.json": "e6db0fcfcfdbd9b284000286a08ef985c63785e795f55a4504a434af18bfee9c",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/external_validation_v3/protocol/PLAN_before_steam_availability_amendment.md": "c7cd113da8e3f3339d26b68f7b2aeac8140b1317e70cfd2606437cbd4f5288a9",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/external_validation_v3/PLAN.md": "9236a1bcbfacf8b6da2741cd0c4f0e2ac9c633d22d0b390920d93452dbcad10b",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/external_validation_v3/protocol/design.json": "9b960f0b5bff85a001a449942a7139a124846abcc48df5eeaeb89bc867a6e29a"
+  },
+  "model_files": {
+    "/gemini/data-1/Qwen3-8B/model-00001-of-00005.safetensors": {
+      "sha256": "31d6a825ae35f11fb85b195b4c42c146c051e446433125a215336abdf95cbf5f",
+      "size": 3996250744,
+      "mtime_ns": 1746111662024229000
+    },
+    "/gemini/data-1/Qwen3-8B/model-00002-of-00005.safetensors": {
+      "sha256": "5991236cea6fe21f3d43cab0f0e84448734fbbe0789816202989f2ddc9d18282",
+      "size": 3993160032,
+      "mtime_ns": 1746110165389600000
+    },
+    "/gemini/data-1/Qwen3-8B/model-00003-of-00005.safetensors": {
+      "sha256": "c5185c4794be2d8a9784d5753c9922db38df478ce11f9ed0b415b7304d896836",
+      "size": 3959604768,
+      "mtime_ns": 1746110395060167000
+    },
+    "/gemini/data-1/Qwen3-8B/model-00004-of-00005.safetensors": {
+      "sha256": "b5ee7de71fbf17db3d5704e0c8f2bc7d005ca9e1d7ca2aeb19827b0cfcaa917a",
+      "size": 3187841392,
+      "mtime_ns": 1746110387695402000
+    },
+    "/gemini/data-1/Qwen3-8B/model-00005-of-00005.safetensors": {
+      "sha256": "20c2d6366ab85c90786ccdd829cd2b9e7d30ef3b2ebbb998280e7e4014b542ff",
+      "size": 1244659840,
+      "mtime_ns": 1746109570027842000
+    },
+    "/gemini/data-1/Qwen3-8B/config.json": {
+      "sha256": "f7c4eadfbbf522470667b797a3c89be2524832d2d599797248dc304fff447c30",
+      "size": 728,
+      "mtime_ns": 1746109236977157000
+    },
+    "/gemini/data-1/Qwen3-8B/tokenizer.json": {
+      "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+      "size": 11422654,
+      "mtime_ns": 1781413530716393000
+    },
+    "/gemini/data-1/Qwen3-8B/tokenizer_config.json": {
+      "sha256": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101",
+      "size": 9732,
+      "mtime_ns": 1758912587622103000
+    },
+    "/gemini/data-1/Qwen3-8B/model.safetensors.index.json": {
+      "sha256": "f9fdbcb91c23971c13ec5d5f2573d2349e8f61f2f049371ec699281748fdb1bc",
+      "size": 32878,
+      "mtime_ns": 1746109241621796000
+    },
+    "/gemini/data-1/Llama-3.1-8B-Instruct/model-00001-of-00004.safetensors": {
+      "sha256": "2b1879f356aed350030bb40eb45ad362c89d9891096f79a3ab323d3ba5607668",
+      "size": 4976698672,
+      "mtime_ns": 1774015353488492000
+    },
+    "/gemini/data-1/Llama-3.1-8B-Instruct/model-00002-of-00004.safetensors": {
+      "sha256": "09d433f650646834a83c580877bd60c6d1f88f7755305c12576b5c7058f9af15",
+      "size": 4999802720,
+      "mtime_ns": 1774015386033419000
+    },
+    "/gemini/data-1/Llama-3.1-8B-Instruct/model-00003-of-00004.safetensors": {
+      "sha256": "fc1cdddd6bfa91128d6e94ee73d0ce62bfcdb7af29e978ddcab30c66ae9ea7fa",
+      "size": 4915916176,
+      "mtime_ns": 1774015312540516000
+    },
+    "/gemini/data-1/Llama-3.1-8B-Instruct/model-00004-of-00004.safetensors": {
+      "sha256": "92ecfe1a2414458b4821ac8c13cf8cb70aed66b5eea8dc5ad9eeb4ff309d6d7b",
+      "size": 1168138808,
+      "mtime_ns": 1774015170884244000
+    },
+    "/gemini/data-1/Llama-3.1-8B-Instruct/config.json": {
+      "sha256": "29e4c210b0d6ac178b16b2a255a568bdb23b581e50ca1ef6a6d071dd85704e6e",
+      "size": 855,
+      "mtime_ns": 1774015087986101000
+    },
+    "/gemini/data-1/Llama-3.1-8B-Instruct/tokenizer.json": {
+      "sha256": "79e3e522635f3171300913bb421464a87de6222182a0570b9b2ccba2a964b2b4",
+      "size": 9085657,
+      "mtime_ns": 1774015090345852000
+    },
+    "/gemini/data-1/Llama-3.1-8B-Instruct/tokenizer_config.json": {
+      "sha256": "177c7b61e616fecb84c17ce0591acb92c6c4d60e9ac5ababfb940ff23bbcd424",
+      "size": 55351,
+      "mtime_ns": 1774015089169032000
+    },
+    "/gemini/data-1/Llama-3.1-8B-Instruct/model.safetensors.index.json": {
+      "sha256": "146776fce3f6db1103aa6f249e65ee5544c5923ce6f971b092eee79aa6e5d37b",
+      "size": 23950,
+      "mtime_ns": 1774015088398373000
+    }
+  },
+  "cpu_fixtures_sha256": "7e3aa5090633745a625f5c4454e6d5b7458b4fddea756fe592609f41014a1c84",
+  "native_gpu_smokes": [
+    {
+      "record": "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/external_validation_v3/outputs/smoke/ml25m/Qwen3-8B/e58cc40d20de/run_record.json",
+      "sha256": "0aff030fcea8e17b963a7e0afad064fbe88a643b6f85706c4f727ac2f205d7e4",
+      "contexts": 1
+    },
+    {
+      "record": "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/external_validation_v3/outputs/smoke/ml25m/Llama-3.1-8B-Instruct/c925bad959af/run_record.json",
+      "sha256": "1d5a81d6b8ada5e288b7157a318d21406823b4697dcc4af173e6d494e35020a7",
+      "contexts": 1
+    },
+    {
+      "record": "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/external_validation_v3/outputs/smoke/steam/Qwen3-8B/fbd0b2f45060/run_record.json",
+      "sha256": "c83f1bd70b5714feb77d28b974584cd6ebb14dda9a58d6deba9612ce679628c7",
+      "contexts": 1
+    },
+    {
+      "record": "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/external_validation_v3/outputs/smoke/steam/Llama-3.1-8B-Instruct/79fa5c3529f3/run_record.json",
+      "sha256": "bf9e0b345ee5ec89cdbac2879a09680b8b3db60122d9a98a5196bdd3bbfe92ab",
+      "contexts": 1
+    }
+  ],
+  "historical_qualification_release_sha256": "bb9cf95242954c936ac67d47d5c93428441954d94b8d09ac6662048bd3a1d87f",
+  "original_test_opened": false,
+  "new_users_relative_to_audited_ml25m_tables": true,
+  "steam_historical_overlap_disclosed": true,
+  "foundation_pretraining_exclusion_claim": false,
+  "final_evaluation_source": "new ML25M users and strictly rebuilt Steam; locked until calibration_release and test_release",
+  "calibration_changes_after_evaluation": false,
+  "environment": {
+    "python": "3.12.3 (main, Jun 19 2026, 12:46:00) [GCC 13.3.0]",
+    "platform": "Linux-5.15.0-94-generic-x86_64-with-glibc2.39",
+    "libraries": {
+      "numpy": "2.3.5",
+      "scipy": "1.18.1",
+      "pandas": "3.0.5",
+      "pyarrow": "25.0.1",
+      "scikit-learn": "1.9.0",
+      "torch": "2.13.0",
+      "transformers": "5.15.1",
+      "safetensors": "0.8.0"
+    },
+    "cuda_available": true,
+    "deterministic_algorithms": false,
+    "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+    "cuda_matmul_TF32_allowed": false,
+    "cuda_device_count": 1,
+    "gpus": [
+      "NVIDIA A800-SXM4-80GB"
+    ]
+  }
+}

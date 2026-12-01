@@ -1,0 +1,58 @@
+{
+  "created_utc": "2026-11-03T05:56:05.041656+00:00",
+  "extension_release_sha256": "05e9a24d473691e85195126b5d1027789aead1ca48f4bd9a621cd5bbce2036a0",
+  "sources": {
+    "extension": {
+      "code/analyze_extension.py": "6d7f9c912f32751bda2aac3a97bf668320c7a4183188c1caf039e623fd71ddc1",
+      "code/experiment.py": "f94678e405c8368f167a9482282181c4f48c939ae43c0c93534ff0faa79f8062",
+      "code/fixtures.py": "fb6c18b2fc615f8dd50b750f54cb16d4fa5431cec886932794a5bfbdeeded147",
+      "code/freeze.py": "41208601c1d7bcd2763785e26a77354e472b65e6796bf3cf53c6d2777e94ed20",
+      "code/lib.py": "91d15530973d0b7456e0cad70c944fb082d27f6d65902be834a0521e29603dd9",
+      "code/pipeline.py": "9dc3e576f6e957a8e077db7b89e386154a1fa3761b3ac6ca418915825773761c",
+      "code/prepare.py": "ff427591f5d67af89d8d56b2b967f47bfed283d8bc6ed748732bae08cc0dbb13",
+      "code/release_test.py": "b0f33d24dea2394ac7eea1027ccc333e22adb8630c499c1b91275bf990b62e83"
+    },
+    "reused": {
+      "code/common.py": "25a77532b3f884193fe23a263968775e3974364643e25f7fdf86b13f90a10f17",
+      "code/geometry.py": "45a6544a46a282ed1a1ea87c88a892904b133ac72fa63665db7044af98ee2fd4",
+      "code/live.py": "37942b9ab8736c8422e01f7670fbd549c08cd5ba1747acce352c67ab073555d4",
+      "code/suffix_execution.py": "a91a5feba6ee20b42f38b5c0019f12bc5956924594958f9ab9bc8f763f2f04d2",
+      "engineering/controller_math.py": "edf265c3283fa183dbec18fecd62ea1e7a86db7561ebc7bed6643289ddd61bab",
+      "engineering/run_endpoint_controller.py": "5270989ade5e126fc41492b5ea5c50b6bc5078b595c750926ff477af02d51b1b"
+    },
+    "validation": {
+      "verify_analysis_fixture.py": "4498cbc1dd6b0235c2450ddaee9c2f96afdab5a75ed7da13d1ab117981f61012",
+      "verify_primary_profile_fixture.py": "0cee9123f4fc92283ee5a9d941bb052f356fa5e90999d969545726845452d9c2",
+      "verify_commits.py": "0811eeeaf7df80f102c9fbc2606a247b75e6c8567a28565dfde4d41f33d37505",
+      "audit_watch.py": "e18d103d5659c92969ca9b0275d18779ddb281db869f14a581b836d7cee661dc"
+    },
+    "plan": "9236a1bcbfacf8b6da2741cd0c4f0e2ac9c633d22d0b390920d93452dbcad10b"
+  },
+  "fit_partition": "calibration only; no evaluation outcomes read",
+  "source_inputs": {
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/controllability_v2/protocol/calibration_release.json": "e25a89783cbb8d0e8bc4fc6fec32c1b1e8e085b4010aa3427392ecc7fb9f2b5d",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/controllability_v2/outputs/calibration_models/ml1m__Qwen3-8B.joblib": "dd3ec209f6fa7f99f02eeea94df265a8cad1452f213d62e7f34778c52eca39e0",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/controllability_v2/outputs/calibration_models/ml1m__Llama-3.1-8B-Instruct.joblib": "9f39d754be24bbdcaf3acd95f8e98b0f09c3a92414a8c574ffdc3b6a739ec3b8",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/controllability_v2/outputs/calibration_models/amazon_beauty__Qwen3-8B.joblib": "80b9370d141fe48287dec1f4ce935ca760a49d628024f91d8309b3fd027075cc",
+    "/gemini/code/research/rec_bias/LatentSteer/research_geometry_decision_v1/extensions/controllability_v2/outputs/calibration_models/amazon_beauty__Llama-3.1-8B-Instruct.joblib": "b526c2c4079b5de4bf455b38cea31ffec00631189c3c0a9f8c1cb1ce55c06ed2"
+  },
+  "source_map": {
+    "ml25m": "ml1m",
+    "steam": "amazon_beauty"
+  },
+  "files": {
+    "outputs/calibration_models/calibration_summary.json": "96bf93bbc13e3b467bd2546f3ffa9194ab4f95cd6ed7dcef9eec01a5fda61c45",
+    "outputs/calibration_models/ml25m__Llama-3.1-8B-Instruct.joblib": "ec619100f3088672b24455bfaad3158e8fd8690483b31a125e8697b41fe88da5",
+    "outputs/calibration_models/ml25m__Llama-3.1-8B-Instruct.json": "9799f99a8a2176008dc6e202fddbd297f33f2765b82946c150e5d97d3898b6c8",
+    "outputs/calibration_models/ml25m__Qwen3-8B.joblib": "8fcc06ca7456a4ba6b633320a131b245fad63ba6ae53a45ff33e14ba52b77979",
+    "outputs/calibration_models/ml25m__Qwen3-8B.json": "6e7549d24f2d1276282f43eca9a9e2546bb8dc84ac11f457bfa99aff9966c32e",
+    "outputs/calibration_models/steam__Llama-3.1-8B-Instruct.joblib": "9ed04c647070ba8e6f9b9b2217156ac0f74b76c875e50194b766167bba1d7024",
+    "outputs/calibration_models/steam__Llama-3.1-8B-Instruct.json": "33e32e011b2a1ef75a3547e3eb8875187acb4a4b067686d847e7abde1746555a",
+    "outputs/calibration_models/steam__Qwen3-8B.joblib": "c97ea391e49d09c6ca0739f3d25c78b4d0a80bd0077d1d09c1b889a7e1a26202",
+    "outputs/calibration_models/steam__Qwen3-8B.json": "ed681e18e72c4af0aa1c5af855282e7eef0235a8d3b4320fcb21b7cf6f2e7ada",
+    "outputs/source_models/ml25m__Llama-3.1-8B-Instruct.joblib": "9f39d754be24bbdcaf3acd95f8e98b0f09c3a92414a8c574ffdc3b6a739ec3b8",
+    "outputs/source_models/ml25m__Qwen3-8B.joblib": "dd3ec209f6fa7f99f02eeea94df265a8cad1452f213d62e7f34778c52eca39e0",
+    "outputs/source_models/steam__Llama-3.1-8B-Instruct.joblib": "b526c2c4079b5de4bf455b38cea31ffec00631189c3c0a9f8c1cb1ce55c06ed2",
+    "outputs/source_models/steam__Qwen3-8B.joblib": "80b9370d141fe48287dec1f4ce935ca760a49d628024f91d8309b3fd027075cc"
+  }
+}

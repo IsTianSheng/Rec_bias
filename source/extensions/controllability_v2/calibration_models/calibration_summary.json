@@ -1,0 +1,174 @@
+[
+  {
+    "dataset": "ml1m",
+    "model": "Qwen3-8B",
+    "choices": {
+      "0.02": {
+        "projected_dose": 0.01,
+        "penalty_method": "penalty_1",
+        "dose_calibration_success": 0.009259259259259259,
+        "penalty_calibration_success": 0.007936507936507936
+      },
+      "0.05": {
+        "projected_dose": 0.01,
+        "penalty_method": "penalty_1",
+        "dose_calibration_success": 0.009259259259259259,
+        "penalty_calibration_success": 0.007936507936507936
+      }
+    },
+    "hard_rule_thresholds": {
+      "margin_cost": 0.003210043439150197,
+      "role_cost": 0.00807250658256192,
+      "margin_match_role_coverage": 0.00904693140887675
+    },
+    "training_users": 252,
+    "training_strict_contexts": 57,
+    "event_users": 52,
+    "gated_contexts": 224,
+    "in_sample_metrics_for_diagnostics_only": {
+      "base": {
+        "brier": 0.02711690795259982,
+        "auc": 0.9838867555153981,
+        "average_precision": 0.8063857227506879
+      },
+      "aug": {
+        "brier": 0.026812566816353085,
+        "auc": 0.9850663855633363,
+        "average_precision": 0.8133591952831221
+      }
+    },
+    "fallback": {
+      "base": false,
+      "aug": false
+    }
+  },
+  {
+    "dataset": "ml1m",
+    "model": "Llama-3.1-8B-Instruct",
+    "choices": {
+      "0.02": {
+        "projected_dose": 0.02,
+        "penalty_method": "penalty_1",
+        "dose_calibration_success": 0.1111111111111111,
+        "penalty_calibration_success": 0.11904761904761904
+      },
+      "0.05": {
+        "projected_dose": 0.02,
+        "penalty_method": "penalty_1",
+        "dose_calibration_success": 0.1111111111111111,
+        "penalty_calibration_success": 0.14682539682539683
+      }
+    },
+    "hard_rule_thresholds": {
+      "margin_cost": 0.020351700024827408,
+      "role_cost": 0.02923416971578256,
+      "margin_match_role_coverage": 0.028658756047472412
+    },
+    "training_users": 252,
+    "training_strict_contexts": 227,
+    "event_users": 162,
+    "gated_contexts": 598,
+    "in_sample_metrics_for_diagnostics_only": {
+      "base": {
+        "brier": 0.0634287733426935,
+        "auc": 0.970503734916683,
+        "average_precision": 0.9369838056418434
+      },
+      "aug": {
+        "brier": 0.06066385889608141,
+        "auc": 0.9731102653997654,
+        "average_precision": 0.9437533388165885
+      }
+    },
+    "fallback": {
+      "base": false,
+      "aug": false
+    }
+  },
+  {
+    "dataset": "amazon_beauty",
+    "model": "Qwen3-8B",
+    "choices": {
+      "0.02": {
+        "projected_dose": 0.0025,
+        "penalty_method": "penalty_10",
+        "dose_calibration_success": 0.009114583333333332,
+        "penalty_calibration_success": 0.013020833333333332
+      },
+      "0.05": {
+        "projected_dose": 0.0025,
+        "penalty_method": "penalty_10",
+        "dose_calibration_success": 0.009114583333333332,
+        "penalty_calibration_success": 0.013020833333333332
+      }
+    },
+    "hard_rule_thresholds": {
+      "margin_cost": 0.0030478986441820157,
+      "role_cost": 0.008534876794933385,
+      "margin_match_role_coverage": 0.009350537574451187
+    },
+    "training_users": 256,
+    "training_strict_contexts": 59,
+    "event_users": 57,
+    "gated_contexts": 223,
+    "in_sample_metrics_for_diagnostics_only": {
+      "base": {
+        "brier": 0.03012858280533797,
+        "auc": 0.9802299729865412,
+        "average_precision": 0.7276339930210434
+      },
+      "aug": {
+        "brier": 0.02875645410448814,
+        "auc": 0.9825249217087808,
+        "average_precision": 0.7418330054884659
+      }
+    },
+    "fallback": {
+      "base": false,
+      "aug": false
+    }
+  },
+  {
+    "dataset": "amazon_beauty",
+    "model": "Llama-3.1-8B-Instruct",
+    "choices": {
+      "0.02": {
+        "projected_dose": 0.02,
+        "penalty_method": "penalty_10",
+        "dose_calibration_success": 0.08203125,
+        "penalty_calibration_success": 0.07942708333333333
+      },
+      "0.05": {
+        "projected_dose": 0.02,
+        "penalty_method": "penalty_1",
+        "dose_calibration_success": 0.08203125,
+        "penalty_calibration_success": 0.09244791666666666
+      }
+    },
+    "hard_rule_thresholds": {
+      "margin_cost": 0.019372787771666334,
+      "role_cost": 0.03368490451833576,
+      "margin_match_role_coverage": 0.027036433515390507
+    },
+    "training_users": 256,
+    "training_strict_contexts": 150,
+    "event_users": 117,
+    "gated_contexts": 546,
+    "in_sample_metrics_for_diagnostics_only": {
+      "base": {
+        "brier": 0.048487473869999534,
+        "auc": 0.9772168284789644,
+        "average_precision": 0.9066197004184923
+      },
+      "aug": {
+        "brier": 0.044193776977175026,
+        "auc": 0.9806148867313917,
+        "average_precision": 0.9231084275528678
+      }
+    },
+    "fallback": {
+      "base": false,
+      "aug": false
+    }
+  }
+]
